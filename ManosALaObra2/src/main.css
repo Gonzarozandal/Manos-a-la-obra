@@ -1,0 +1,62 @@
+/* Centrar todo el contenido de la página */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;    
+    margin: 0;
+}
+
+#Titulo {
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Contenedor del input y botón */
+.AddTarea {
+    display: flex;
+    justify-content: center;
+    gap: 10px; /* espacio entre input y botón */
+    margin-bottom: 20px;
+}
+
+/* Input más ancho */
+.AddTarea input[type="text"] {
+    width: 400px;
+    padding: 10px;
+    font-size: 18px;
+}
+
+/* Botón más grande */
+.AddTarea button {
+    font-size: 18px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+/* Cada tarea en un recuadro */
+.Tarea {
+  border: 1px solid black;  /* borde simple */
+  padding: 12px;             /* espacio interno más grande */
+  margin: 8px 0;             /* separación entre tareas */
+  display: flex;             /* alinear checkbox, texto y botón en línea */
+    align-items: center;
+  gap: 12px;                 /* espacio entre elementos */              /* ancho del recuadro */
+  justify-content: space-between; /* separar checkbox, texto y botón */
+  font-size:24px;           /* texto de la tarea más grande */
+}
+
+/* Botón de eliminar un poco más grande */
+.Tarea button {
+    font-size: 18px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+/* Opcional: checkbox más grande */
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
