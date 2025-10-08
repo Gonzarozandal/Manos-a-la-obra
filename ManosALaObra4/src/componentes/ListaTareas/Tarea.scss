@@ -1,0 +1,46 @@
+.tarea {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #1b1b1b;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin: 8px 0;
+
+  label {
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    flex: 1;
+  }
+
+  input[type="checkbox"] {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #d73d3d;
+    border-radius: 5px;
+    background-color: transparent;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.2s ease;
+
+    &:hover {
+      box-shadow: 0 0 5px #d73d3d;
+    }
+
+    &:checked {
+      background-color: #d73d3d;
+      border-color: #d73d3d;
+    }
+
+    &:checked::after {
+      content: "✔";
+      color: #fff;
+      font-size: 12px;
+      position: absolute;
+      top: 0,5px;
+      left: 3px;
+    }
+  }
+}

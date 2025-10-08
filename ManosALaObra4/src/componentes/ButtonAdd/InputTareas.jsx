@@ -1,5 +1,7 @@
 import { useState } from "react";
 import TareaClass from "../ListaTareas/TareaClass.jsx";
+import "./inputTareas.scss";
+
 
 function ButtonAdd({ tareas, setTareas }) {
   const [inputValue, setInputValue] = useState("");
@@ -17,7 +19,7 @@ function ButtonAdd({ tareas, setTareas }) {
   }
 
   return (
-    <div className="button-add-container">
+    <div className="button-tareas">
       <input
         type="text"
         value={inputValue}

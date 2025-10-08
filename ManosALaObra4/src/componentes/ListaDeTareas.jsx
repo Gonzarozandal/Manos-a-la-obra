@@ -1,8 +1,8 @@
 import { useState } from "react";
-import Tarea from "./Tarea.jsx";
-import ButtonDelete from "./ButtonDelete.jsx";
-import ButtonAdd from "../ButtonAdd/InputTareas.jsx";
-
+import Tarea from "./ListaTareas/Tarea.jsx";
+import ButtonDelete from "./ListaTareas/ButtonDelete.jsx";
+import ButtonAdd from "./ButtonAdd/InputTareas.jsx";
+import "./listaDeTareas.scss";
 function ListaDeTareas() {
   const [tareas, setTareas] = useState([]);
 

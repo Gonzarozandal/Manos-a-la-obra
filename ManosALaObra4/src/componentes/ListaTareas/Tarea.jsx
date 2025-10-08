@@ -1,3 +1,4 @@
+import "./tarea.scss";
 function Tarea({ id, completada, titulo, onChange }) {
   return (
     <div className="tarea">
